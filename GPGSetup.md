@@ -16,3 +16,5 @@ signing.password=123456
 signing.secretKeyRingFile=secretkey.gpg
 ```
 __The `signing.keyId` is the last 8 characters of the key id.__
+
+You can find more information in the official Gradle documentation [here](https://docs.gradle.org/current/userguide/signing_plugin.html#sec:signatory_credentials).

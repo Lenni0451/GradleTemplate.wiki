@@ -15,6 +15,8 @@ ossrhUsername=user
 ossrhPassword=123456
 ```
 
+You can find more information in the official Sonatype documentation [here](https://central.sonatype.org/publish/publish-gradle/).
+
 ## Gradle plugin portal
 The Gradle plugin portal is used to publish Gradle plugins.\
 A configuration for this is not included in this template, but can be configured manually if required.\
