@@ -16,3 +16,4 @@ Some things included in this template:
 ## Table of Contents
 - [maven publishing credentials](MavenPublishingCredentials)
 - [gpg setup](GPGSetup)
+- [commit signing](CommitSigning)

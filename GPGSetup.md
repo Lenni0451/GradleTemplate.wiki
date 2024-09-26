@@ -11,7 +11,8 @@ gpg --export-secret-key > secretkey.gpg
 
 The secret key can then be used to sign the jar file(s) when publishing:
 ```properties
-signing.keyId=ABC12345
+signing.keyId=A1B2C3D4
 signing.password=123456
 signing.secretKeyRingFile=secretkey.gpg
 ```
+__The `signing.keyId` is the last 8 characters of the key id.__
