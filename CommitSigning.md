@@ -5,8 +5,8 @@ When using Linux, you'll figure it out yourself `:)`.
 
 After creating a GPG key, you can add it to your git configuration:
 ```shell
-git config --global user.signingkey=A1B2C3D4
-git config --global commit.gpgsign=true
+git config --global user.signingkey A1B2C3D4
+git config --global commit.gpgsign true
 ```
 
 It might also be necessary to set the GPG program in the git configuration:
